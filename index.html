@@ -7,42 +7,81 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1 id="main-name">Gabriel Pinto</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">home</a></li>
-                <li><a href="#about">about</a></li>
-                <li><a href="#skills">skills</a></li>
-                <li><a href="#projects">projects</a></li>
-                <li><a href="#contact">contact</a></li>
-            </ul> 
-        </nav>
 
+    <header>
+        <div class="contain-header">
+            <h1 id="main-name">Gabriel Pinto</h1>
+            <nav>
+                <ul>
+                    <li><a class="navBar" href="#home">home</a></li>
+                    <li><a class="navBar" href="#about">about</a></li>
+                    <li><a class="navBar" href="#skills">skills</a></li>
+                    <li><a class="navBar" href="#projects">projects</a></li>
+                    <li><a class="navBar" href="#contact">contact</a></li>
+                </ul> 
+            </nav>
+        </div>
 
     </header>
-
-    <section class="section-aline">
-        <div >
-            <h2 class="text-home">I am Gabriel</h2>
-            <h2  class="text-home">Estudade de ADS</h2>
-            <p class="text-home">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod maiores error sunt veniam vitae suscipit, beatae blanditiis cumque placeat accusamus nemo qui incidunt libero alias quo aspernatur consequatur aliquam laborum.</p>
-
-        </div>
-        <div id="img-div">
-            <img src="img/avatar_cartun.svg" class="avatar">
-        </div>    
-    </section>
-    
-
     <main>
 
+        <section class="section-align">
+            <div class="contain-hero">
+                <div class="block-text">
+
+
+                    <div id="text-1">
+                       <h2 class="text-home">Olá, eu sou <br></h2> 
+                       <h2 class="text-home" id="text-1-color">Gabriel Pinto</h2>
+                    </div>
+                    
+                    <div class="text-digitando">
+                        <h3  class="text-home">Estudade de ADS</h3>
+                    </div>
+
+                    <div id="text-2">
+                        <p class="text-home">Sou estudante de Análise e Desenvolvimento de Sistemas,<br> apaixonado por tecnologia e desenvolvimento. Estou<br> construindo meus conhecimentos em programação, explorando<br> novas ferramentas e criando projetos que representam minha<br> evolução e dedicação à área.</p>
+                    </div>
+
+                    <div>
+                        <button class="button-projeto">Projetos</button>
+                        <button class="button-contato">Contato</button>
+                    </div>
+                    
+
+                </div>
+                <div id="img-div">
+                    <img src="img/avatar_cartun.svg" class="avatar">
+                </div>  
+            </div>
+        </section>
+
+        
+
+    
     </main>
-
-
+    
     <footer>
 
+        <div class="FooterDivPai">
+            <p id="footer-copyright">© 2026 Gabriel Pinto. Todos os direitos reservados.</p> 
+            <div class="FooterContent" ><br>
+                <div>
+                    <ul class="footerUl">
+                        <li><a class="footerNavBar" href="#home">home</a></li>
+                        <li><a class="footerNavBar" href="#about">about</a></li>
+                        <li><a class="footerNavBar" href="#skills">skills</a></li>
+                        <li><a class="footerNavBar" href="#projects">projects</a></li>
+                        <li><a class="footerNavBar" href="#contact">contact</a></li>
+                    </ul> 
+                </div>
+                <button class="FooterButton">Voltar</button>
+            </div> 
+        </div>
+
     </footer>
+
+
     <script src="script.js"></script>
 </body>
 </html>
