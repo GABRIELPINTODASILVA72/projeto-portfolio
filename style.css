@@ -51,7 +51,6 @@ body{
 .section-align{
     height: 100vh;
     width: 100%;
-   
     display: flex;
     align-items: center;
 
@@ -119,6 +118,87 @@ body{
     border-color: rgba(255, 255, 255, 0.08);
     background-color: transparent;
     
+}
+/* SECTION-2 */
+.div-BlockText{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-right: 15%;
+    margin-left: 15%;
+   
+}
+.about-block h4{
+   color: #f3f4f6 ;
+   margin-bottom: 10px; 
+}
+.about-block p{
+    color: #9ca3af;
+    font-size: 0.9rem;
+
+}
+.section-2{
+    height: 100vh;
+    width: 100%;
+}
+.text-gray{
+    color: #9ca3af;
+    font-size: 1.1rem;
+    margin-right: 28%;
+    margin-left: 28%;
+    text-align: center;
+}
+.text-colorido{
+    color: #a855f7;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+}
+.about-block{
+    background: rgba(13,17 ,33 ,0.7 );
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 24px;
+    text-align: left;
+    padding-right: 100px;
+
+    backdrop-filter: blur(8px);
+}
+.blocks-div{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.div-text-h3{
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #f3f4f6;
+}
+.about-text p {
+    color: #9ca3af;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+.div-about{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 60px;
+
+}
+.about-button{
+    padding: 20px;
+    color: white;
+    background-color: #a855f7;
+    border-radius: 10px;
+   
 }
 /*FOOTER*/
 
