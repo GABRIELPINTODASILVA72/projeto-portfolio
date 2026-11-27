@@ -36,9 +36,11 @@ body{
     
 }
 
-#main-name{
-    color: white;
-
+#main-name {
+    background: linear-gradient(90deg, #3b82f6 0%, #8b5cf6 55%, #d946ef 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
 .navBar{
     color: rgb(188, 188, 188);
@@ -200,9 +202,33 @@ body{
     border-radius: 10px;
    
 }
+/*********************************************************************/
+/* Navbar transparente e sem border-bottom no topo */
+.contain-header {
+  background-color: transparent;
+  border-bottom-color: transparent;
+  backdrop-filter: none;
+  transition: background-color 0.25s ease, border-bottom-color 0.25s ease, backdrop-filter 0.25s ease;
+}
 
+/* Navbar quando rola a página */
+.contain-header.is-scrolled {
+  background-color: rgba(7, 9, 19, 0.72);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+}
 
+/* Botão de voltar escondido quando está no topo */
+.FooterButton {
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
 
+.FooterButton.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+/*************************************************************************/
 
 
 /* SEÇÃO MINHAS HABILIDADES */
